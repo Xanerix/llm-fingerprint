@@ -2,7 +2,16 @@
 
 LLM Fingerprint 帮你判断一个 AI 接口的回答最像哪款模型。它会让接口生成三组数字，与已知模型的回答进行比较，列出最相似的三个模型。
 
-支持 Windows 11 64 位。可以用桌面窗口操作，也可以用命令行。当前仓库提供源码，运行方法见[开发指南](DEVELOPMENT.md#从源码运行)。
+本项目由 AI 模型 `gpt-6.3-astra` 编写，初衷是通过开发一款 Windows 桌面应用，体验新的 [NSH 框架](https://github.com/longbridge/nsh)。
+
+## 下载
+
+适用于 Windows 11 64 位。前往 [GitHub Releases](https://github.com/Xanerix/llm-fingerprint/releases/latest) 下载：
+
+- **桌面版** `llm-fingerprint.zip`：解压整个压缩包，双击 `llm-fingerprint.exe` 即可使用。
+- **命令行版** `llmfp-windows-x64.zip`：解压后在 PowerShell 中运行 `llmfp.exe`。
+
+想从源码运行？请看[开发指南](DEVELOPMENT.md#从源码运行)。
 
 ## 检测一个接口
 

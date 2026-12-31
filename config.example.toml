@@ -1,0 +1,6 @@
+# 仅在运行 detect --config 时读取。API Key 由 LLMFP_API_KEY 环境变量提供。
+api = "messages" # responses / chat-completions / messages
+base_url = "http://127.0.0.1:4135/v1"
+model = "cl-claude-chatgpt-swic--gpt-6.3-astra"
+expected = "gpt-6.3-astra" # 可选，仅供本地对照
+# bank_dir = 'D:\lmfpd\data' # 可选，默认读取共享缓存

@@ -1,0 +1,40 @@
+[package]
+name = "nsh-app-llm-fingerprint"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+default-run = "nsh-app-llm-fingerprint"
+
+[features]
+default = ["gui", "cli"]
+gui = ["dep:nsh-core", "dep:nsh-base", "dep:nsh-platform-windows"]
+cli = ["dep:clap", "dep:toml", "dep:tempfile"]
+
+[[bin]]
+name = "nsh-app-llm-fingerprint"
+path = "src/main.rs"
+required-features = ["gui"]
+
+[[bin]]
+name = "llmfp"
+path = "src/bin/llmfp.rs"
+required-features = ["cli"]
+
+[dependencies]
+nsh-core = { version = "=0.12.0", optional = true }
+nsh-base = { version = "=0.12.0", default-features = false, optional = true }
+nsh-platform-windows = { version = "=0.12.0", default-features = false, features = ["svg", "net"], optional = true }
+clap = { version = "4.5", features = ["derive"], optional = true }
+toml = { version = "1", default-features = false, features = ["parse", "serde", "std"], optional = true }
+tempfile = { version = "3", optional = true }
+lmfpd = "=0.4.0"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_path_to_error = "0.1"
+url = "2"
+ureq = "3.5"
+
+[dev-dependencies]
+sha2 = "0.10"
+tempfile = "3"

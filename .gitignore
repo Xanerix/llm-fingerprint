@@ -1,0 +1,8 @@
+/target/
+/.nsh/
+/dist/
+.env
+/data.bin
+/identify.json
+/report.json
+/config.toml
